@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Pet for Adoption - AdoptMe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">AdoptMe</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="pets.html">Available Pets</a></li>
+                <li><a href="post-pet.html" class="active">Post Pet</a></li>
+                <li><a href="index.html#how-it-works">How It Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="post-pet-container">
+        <h1>Post Your Pet for Adoption</h1>
+        <form id="postPetForm" class="post-pet-form">
+            <div class="form-group">
+                <label for="petName">Pet's Name:</label>
+                <input type="text" id="petName" name="petName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="petType">Pet Type:</label>
+                <select id="petType" name="petType" required>
+                    <option value="">Select pet type</option>
+                    <option value="dog">Dog</option>
+                    <option value="cat">Cat</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="petAge">Age:</label>
+                <div class="age-input-group">
+                    <input type="number" id="petAge" name="petAge" min="0" required>
+                    <select id="ageUnit" name="ageUnit" required>
+                        <option value="months">Months</option>
+                        <option value="years">Years</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="petBreed">Breed:</label>
+                <input type="text" id="petBreed" name="petBreed" required>
+            </div>
+
+            <div class="form-group">
+                <label for="petDescription">Description:</label>
+                <textarea id="petDescription" name="petDescription" rows="4" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="petImage">Pet's Photo:</label>
+                <input type="file" id="petImage" name="petImage" accept="image/*" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactInfo">Contact Information:</label>
+                <input type="tel" id="contactInfo" name="contactInfo" required>
+            </div>
+
+            <button type="submit" class="btn">Post for Adoption</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AdoptMe. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

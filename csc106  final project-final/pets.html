@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Available Pets - AdoptMe</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">AdoptMe</div>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="pets.html" class="active">Available Pets</a></li>
+        <li><a href="post-pet.html">Post Pet</a></li>
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="pets" id="pets">
+    <h2>Available Pets</h2>
+    <div class="pet-grid">
+      <div class="pet-card" data-pet="Max" data-type="Dog" data-age="2" data-age-display="2 months" data-breed="Golden Retriever" data-description="Friendly and playful dog who loves to play fetch.">
+        <img src="max.jpg" alt="Max the Dog">
+        <h3>Max</h3>
+        <p>Dog</p>
+        <div class="pet-buttons">
+          <button class="btn info-btn">Info</button>
+          <button class="btn adopt-btn">Adopt Now</button>
+        </div>
+      </div>
+      <div class="pet-card" data-pet="Whiskers" data-type="Cat" data-age="1" data-age-display="1 month" data-breed="Siamese" data-description="Calm and affectionate cat who loves to cuddle.">
+        <img src="cat.jpg" alt="Whiskers the Cat">
+        <h3>Whiskers</h3>
+        <p>Cat</p>
+        <div class="pet-buttons">
+          <button class="btn info-btn">Info</button>
+          <button class="btn adopt-btn">Adopt Now</button>
+        </div>
+      </div>
+      <!-- Add more pet-cards as needed -->
+    </div>
+  </section>
+
+  <!-- Info Modal -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Pet Information</h2>
+      <div class="pet-info">
+        <p><strong>Name:</strong> <span id="infoName"></span></p>
+        <p><strong>Pet Type:</strong> <span id="infoType"></span></p>
+        <p><strong>Age:</strong> <span id="infoAge"></span></p>
+        <p><strong>Breed:</strong> <span id="infoBreed"></span></p>
+        <p><strong>Description:</strong> <span id="infoDescription"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Adoption Modal -->
+  <div id="adoptModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Adoption Form</h2>
+      <form id="adoptionForm">
+        <div class="form-group">
+          <label for="petName">Pet Name</label>
+          <input type="text" id="petName" name="petName" readonly>
+        </div>
+        <div class="form-group">
+          <label for="yourName">Your Name</label>
+          <input type="text" id="yourName" name="yourName" required placeholder="Jane Doe">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="jane@example.com">
+        </div>
+        <div class="form-group">
+          <label for="contact">Contact Number</label>
+          <input type="tel" id="contact" name="contact" required placeholder="+63 912 345 6789">
+        </div>
+        <div class="form-group">
+          <label for="message">Why do you want to adopt?</label>
+          <textarea id="message" name="message" rows="4" required placeholder="I have a big backyard..."></textarea>
+        </div>
+        <button type="submit" class="btn">Submit Request</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 AdoptMe. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

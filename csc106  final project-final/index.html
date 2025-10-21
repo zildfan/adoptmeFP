@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AdoptMe - Pet Adoption System</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .hero {
+      background:
+        linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+        url('bg2.png') center/cover no-repeat;
+      padding: 200px 20px;
+      text-align: center;
+      color: #000;
+      animation: fadeInHero 1.2s ease-in-out;
+    }
+    .how-it-works {
+      margin-top: 80px;
+    }
+    footer {
+      margin-top: 80px;
+    }
+    @keyframes fadeInHero {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">AdoptMe</div>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="pets.html">Available Pets</a></li>
+        <li><a href="post-pet.html">Post Pet</a></li>
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Find your fur-ever friend</h1>
+      <p>Helping loving pets find loving homes.</p>
+      <a href="pets.html" class="btn">Adopt Now</a>
+    </div>
+  </section>
+
+  <section class="how-it-works" id="how-it-works">
+    <h2>How Adoption Works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Browse Pets</h3>
+        <p>Explore all available pets and find your perfect match.</p>
+      </div>
+      <div class="step">
+        <h3>2. View Details</h3>
+        <p>Click "Info" to see more about each pet's story, age, and personality.</p>
+      </div>
+      <div class="step">
+        <h3>3. Apply to Adopt</h3>
+        <p>Click "Adopt Now" and fill out the adoption form.</p>
+      </div>
+      <div class="step">
+        <h3>4. Wait for Approval</h3>
+        <p>Our team will review your application and contact you.</p>
+      </div>
+      <div class="step">
+        <h3>5. Meet & Bring Home</h3>
+        <p>Meet your new friend and welcome them to your family!</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h2>Contact Us <span>🐾</span></h2>
+    <p>Have questions, suggestions, or want to help more pets? Reach out below!</p>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <div class="creators">
+      <div class="creator-card">
+        <img src="james.jpg" alt="James Kirby Orias" class="avatar">
+        <h4>James Kirby Orias</h4>
+        <p>Developer 💻</p>
+        <p>🐱 Cat lover</p>
+      </div>
+      <div class="creator-card">
+        <img src="jhared.jpg" alt="Jhared Miguel Paderna" class="avatar">
+        <h4>Jhared Miguel Paderna</h4>
+        <p>Developer 💻</p>
+        <p>🐶 Dog lover</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 AdoptMe. All rights reserved.</p>
+  </footer>
+</body>
+</html>
